@@ -2,17 +2,8 @@ import express from "express";
 import { dataGit, GitHubRepo } from "../common/interfaces.js";
 import { sleep } from "../common/sleep.helper.js";
 
-interface GitHubUserData {
-  id: number;
-  login: string;
-  name: string;
-  bio: string;
-  public_repos: number;
-  repos_url: string;
-}
-
 interface UserWithRepos {
-  user: GitHubUserData;
+  user: dataGit;
   repos: GitHubRepo[];
 }
 
